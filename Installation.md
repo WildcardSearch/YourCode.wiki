@@ -1,0 +1,1 @@
+The plugin is packaged in such a way as to preserve the directory structure of the MyBB forum system. This allows the admin to simply copy everything within the Upload folder, but not the folder itself. To install YourCode on your forum, copy the files; Install in ACP; and begin controlling YourCode.
