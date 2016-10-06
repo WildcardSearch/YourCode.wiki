@@ -1,0 +1,1 @@
+YourCode is a plugin for the MyBB forum system that gives the administrator more powerful tools than the native MyCode that ships with MyBB. This wiki serves to house information pertinent to this plugin.
