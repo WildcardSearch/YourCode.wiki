@@ -20,9 +20,9 @@ function yc_example_info() {
 
 YourCode modules must have two functions included that are named according to convention and stored in a PHP file that is locate in the `modules` directory and named appropriately. The first function is `_info()`. This function relays information to the plugin needed for handling of the addon.
 
-`title` - string the title of the plugin
-`description` - string short description
-`version` - string the version number of the module file
+`title` - string the title of the plugin  
+`description` - string short description  
+`version` - string the version number of the module file  
 
 ```php
 function yc_example_parse_message($message) {
